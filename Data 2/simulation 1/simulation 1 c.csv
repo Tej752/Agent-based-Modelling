@@ -1,0 +1,5 @@
+Agent_Type,Avg_Return,Min_Return,Max_Return,Std_Dev
+balanced,7.389926,7.2759,7.503953,0.161258
+momentum_high,7.795379,7.302791,8.287968,0.696625
+rsi_high,8.186775,7.847956,8.525593,0.479162
+volatility_switch,7.804757,7.804757,7.804757,0.0
